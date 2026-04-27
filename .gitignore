@@ -1,0 +1,14 @@
+.DS_Store
+node_modules/
+*.log
+
+dist/
+coverage/
+tsconfig.tsbuildinfo
+
+.agents/skills
+.gemini/skills
+
+.vscode/**/*
+!.vscode/settings.json
+!.vscode/extensions.json

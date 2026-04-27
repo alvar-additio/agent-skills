@@ -1,0 +1,10 @@
+lockfileVersion: '0.1'
+installDir: .agents/skills
+linkTargets: []
+skills:
+  mui-v9-migrate:
+    specifier: link:./skills/mui-v9-migrate
+    resolution:
+      type: link
+      path: skills/mui-v9-migrate
+    digest: ''

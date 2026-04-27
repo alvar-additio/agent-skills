@@ -1,0 +1,18 @@
+{
+  "lockfileVersion": 1,
+  "configVersion": 1,
+  "workspaces": {
+    "": {
+      "name": "agent-skills",
+      "devDependencies": {
+        "prettier": "^3.8.1",
+        "skills-package-manager": "^0.9.0",
+      },
+    },
+  },
+  "packages": {
+    "prettier": ["prettier@3.8.3", "", { "bin": { "prettier": "bin/prettier.cjs" } }, "sha512-7igPTM53cGHMW8xWuVTydi2KO233VFiTNyF5hLJqpilHfmn8C8gPf+PS7dUT64YcXFbiMGZxS9pCSxL/Dxm/Jw=="],
+
+    "skills-package-manager": ["skills-package-manager@0.9.0", "", { "bin": { "skills-package-manager": "bin/skills-package-manager.js", "spm": "bin/spm.js" } }, "sha512-9RlfpPClQvInTBegfxUhMr/UuNvX4OMx7dCSepegruhxnXRtHanb2XVUiK/yqCTDWlBl9LSaY1AwkI1LyeYWRw=="],
+  }
+}
