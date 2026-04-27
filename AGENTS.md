@@ -7,7 +7,7 @@ Guidance for AI coding agents working in this repo.
 Agent Skills repo. One skill today: `mui-v9-migrate`. Install consumers run:
 
 ```bash
-npx skills add <owner>/agent-skills --skill mui-v9-migrate
+npx skills add alvar-additio/agent-skills --skill mui-v9-migrate
 ```
 
 ## Layout

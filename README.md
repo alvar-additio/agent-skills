@@ -5,10 +5,8 @@ Collection of Agent Skills. Currently ships one skill: [`mui-v9-migrate`](./skil
 ## Install
 
 ```bash
-npx skills add <owner>/agent-skills --skill mui-v9-migrate
+npx skills add alvar-additio/agent-skills --skill mui-v9-migrate
 ```
-
-Replace `<owner>` with the GitHub user/org hosting this repo.
 
 ## Skills
 

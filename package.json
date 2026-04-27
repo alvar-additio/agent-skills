@@ -2,17 +2,23 @@
   "name": "agent-skills",
   "private": true,
   "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/alvar-additio/agent-skills.git"
+  },
+  "homepage": "https://github.com/alvar-additio/agent-skills",
+  "bugs": "https://github.com/alvar-additio/agent-skills/issues",
   "scripts": {
     "format": "prettier -w .",
     "lint": "prettier -c .",
     "prepare": "bunx skills-package-manager install"
   },
   "devDependencies": {
-    "prettier": "^3.8.1",
+    "prettier": "^3.8.3",
     "skills-package-manager": "^0.9.0"
   },
-  "packageManager": "bun@1.1.38",
+  "packageManager": "bun@1.3.10",
   "engines": {
-    "bun": ">=1.1"
+    "bun": ">=1.3"
   }
 }
